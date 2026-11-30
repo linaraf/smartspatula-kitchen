@@ -191,6 +191,7 @@ D = {
     "Nasi Goreng": ("plate", {"egg": True, "side": "#C9884B", "sides": 6, "garnish": [GRN, RED]}),
     "Green Pea & Cottage Cheese Dip": ("dip", {"main": "#9CCB6B", "garnish": [WHT], "chips": BRD}),
     "Rice Paper Breakfast Pockets": ("plate", {"sides": 4, "side": GLD, "garnish": [YEL, HRB]}),
+    "Orange Marmalade Loaf Cake": ("loaf", {"main": "#D99A4B", "glaze": "#F0913A", "bits": 8, "garnish": ["#E8771F", "#F5B529"]}),
     "Citrus Loaf Cake": ("loaf", {"main": "#E8C46B", "glaze": WHT, "bits": 4, "garnish": [YEL, ORG]}),
 }
 
