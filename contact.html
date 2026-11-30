@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Get in touch with Smartspatula Kitchen — recipe questions, collaborations, classes and press." />
+    <link rel="icon" href="data:," />
+    <title>Contact — Smartspatula Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&amp;family=Figtree:ital,wght@0,400..700;1,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+  </head>
+  <body>
+    <header class="site-top">
+      <div class="wrap site-top-in">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span><span class="brand-word">Smartspatula</span></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="index.html#all">Recipes</a>
+          <a href="index.html#planner">Planner</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="contact wrap">
+      <div class="contact-intro">
+        <p class="eyebrow">Say hello</p>
+        <h1>Get in touch</h1>
+        <p class="lede">Cooked something from the site, got stuck on a step, or want to work together? Send a note — every message is read by a real person.</p>
+
+        <ul class="reasons">
+          <li><span aria-hidden="true">🍳</span><div><strong>Recipe questions</strong><br />Substitutions, timings, what went wrong.</div></li>
+          <li><span aria-hidden="true">🤝</span><div><strong>Collaborations</strong><br />Brands, sponsored recipes, product reviews.</div></li>
+          <li><span aria-hidden="true">👩‍🍳</span><div><strong>Classes &amp; events</strong><br />Cooking classes, demos, private dinners.</div></li>
+          <li><span aria-hidden="true">📰</span><div><strong>Press</strong><br />Interviews, features and photo requests.</div></li>
+        </ul>
+        <p class="reply-note">I usually reply within 2–3 days.</p>
+      </div>
+
+      <form class="contact-card" id="contact-form" novalidate>
+        <div class="field">
+          <label for="c-name">Your name</label>
+          <input id="c-name" name="name" type="text" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input id="c-email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="c-topic">What's it about?</label>
+          <select id="c-topic" name="topic">
+            <option>Recipe question</option>
+            <option>Collaboration / brand partnership</option>
+            <option>Cooking class or event</option>
+            <option>Press</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" name="message" rows="6" required></textarea>
+        </div>
+        <!-- Spam trap: real people never see or fill this field. -->
+        <div class="hp" aria-hidden="true">
+          <label for="c-website">Leave this empty</label>
+          <input id="c-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        <button type="submit" class="send" id="c-send">Send message</button>
+        <p class="form-status" id="c-status" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <footer class="site-foot wrap">
+      <p>© <span id="year"></span> Smartspatula Kitchen · <a href="index.html">Recipes</a> · <a href="contact.html">Contact</a> · <a href="credits.html">Photo credits</a></p>
+    </footer>
+
+    <script src="js/contact.js"></script>
+  </body>
+</html>

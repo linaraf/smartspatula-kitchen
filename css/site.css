@@ -1,0 +1,83 @@
+/* Shared header/footer + contact page. Colors come from the tokens in styles.css. */
+.site-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding-top: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--line);
+}
+.brand {
+  font-family: var(--font-display); font-weight: 900; font-size: 1.35rem;
+  color: var(--deep); text-decoration: none;
+}
+.site-nav { display: flex; gap: 6px; }
+.site-nav a {
+  padding: 6px 14px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.92rem;
+  color: var(--ink-soft); border: 1px solid transparent;
+}
+.site-nav a:hover { color: var(--burgundy); border-color: var(--line); }
+.site-nav a[aria-current="page"] { background: var(--burgundy); color: var(--cream); }
+
+.site-foot {
+  margin-top: 56px; padding-top: 22px; padding-bottom: 40px; border-top: 2px solid var(--line);
+  color: var(--ink-soft); font-size: 0.9rem; text-align: center;
+}
+
+.contact {
+  display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: start;
+  padding-top: 44px;
+}
+.eyebrow {
+  margin: 0 0 8px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--burgundy);
+}
+.contact h1 { font-size: clamp(2rem, 5vw, 2.8rem); }
+.lede { color: var(--ink-soft); font-size: 1.05rem; margin: 14px 0 26px; max-width: 34em; }
+.reasons { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.reasons li { display: flex; gap: 14px; align-items: flex-start; color: var(--ink-soft); font-size: 0.95rem; }
+.reasons li span { font-size: 1.4rem; line-height: 1.2; }
+.reasons strong { color: var(--ink); }
+.reply-note { margin-top: 24px; font-size: 0.9rem; color: var(--ink-soft); border-left: 3px solid var(--brass); padding-left: 12px; }
+
+.contact-card {
+  background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--brass);
+  border-radius: 14px; padding: 28px; box-shadow: var(--shadow);
+}
+.field { margin-bottom: 16px; }
+.field label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; color: var(--ink); }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 11px 14px; min-height: 46px; font: inherit; font-size: 1rem;
+  border: 2px solid var(--line); border-radius: 10px; background: var(--cream); color: var(--ink);
+}
+.field textarea { resize: vertical; min-height: 140px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--burgundy); }
+.field [aria-invalid="true"] { border-color: #B3261E; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.send {
+  width: 100%; min-height: 50px; border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--burgundy); color: var(--cream); font-weight: 700; font-size: 1rem;
+}
+.send:hover { background: var(--deep); }
+.send:disabled { opacity: 0.6; cursor: wait; }
+.form-status { margin: 12px 0 0; min-height: 1.4em; font-size: 0.92rem; color: var(--ink-soft); text-align: center; }
+.form-status.ok { color: #2E7D32; font-weight: 600; }
+.form-status.err { color: #B3261E; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .send:hover { background: var(--deep); color: #2A0D13; }
+  .form-status.ok { color: #8BD48F; }
+  .form-status.err { color: #F2A29B; }
+  .field [aria-invalid="true"] { border-color: #F2A29B; }
+}
+
+@media (max-width: 760px) {
+  .contact { grid-template-columns: 1fr; gap: 28px; padding-top: 28px; }
+  .contact-card { padding: 20px; }
+  .brand { font-size: 1.15rem; }
+}
+
+/* Recipe page header: count + nav on the right */
+.controls .top-right { display: flex; align-items: center; gap: 14px; }
+
+/* "Open recipe page" link on each card */
+.page-link {
+  display: inline-block; margin: 0 0 12px; font-weight: 700; font-size: 0.9rem;
+  color: var(--burgundy); text-decoration: none; border-bottom: 1.5px solid var(--brass);
+}
+.page-link:hover { color: var(--deep); }
