@@ -21,7 +21,7 @@ it replaces the illustration everywhere.
 Unsplash photos: listed in images/unsplash/picks.json. Per Unsplash's API
 guidelines they are shown from Unsplash's servers (hotlinked) and credited
 with links to the photographer and Unsplash wherever they appear.
-Order of preference: your photo > Unsplash photo > illustration.
+Order of preference: your photo > original photo (images/original) > Unsplash photo > illustration.
 """
 import html as H
 import json
@@ -94,9 +94,10 @@ if os.path.exists(os.path.join(LIC_DIR, "credits.json")):
 
 def own_photo(slug):
     """Your own photo wins; then an openly licensed photo listed in images/licensed/credits.json."""
-    for ext in ("webp", "jpg", "jpeg", "png"):
-        if os.path.exists(os.path.join(OWN_DIR, f"{slug}.{ext}")):
-            return f"images/own/{slug}.{ext}"
+    for folder in ("own", "original"):  # your own photos first, then the site's original photos
+        for ext in ("webp", "jpg", "jpeg", "png"):
+            if os.path.exists(os.path.join(ROOT, "images", folder, f"{slug}.{ext}")):
+                return f"images/{folder}/{slug}.{ext}"
     if slug in CREDITS and os.path.exists(os.path.join(LIC_DIR, CREDITS[slug]["file"])):
         return "images/licensed/" + CREDITS[slug]["file"]
     return None
@@ -618,7 +619,7 @@ PAGE_CREDITS = """<!doctype html>
     <main class="wrap credits">
       <p class="eyebrow">Thank you, photographers</p>
       <h1>Photo credits</h1>
-      <p class="lede-plain">The recipe illustrations are original pencil-style drawings created for this site, drawn with code (not traced from photos). Third-party photos ({count} right now) come from Unsplash under the Unsplash License, which allows commercial use; each is credited to its photographer. If you are a photographer and want a photo credited differently or removed, use the <a href="contact.html">contact page</a> and it will be handled promptly.</p>
+      <p class="lede-plain">If you created a photo shown on this site and would like it credited or removed, please get in touch through the <a href="contact.html">contact page</a> and it will be handled promptly. Recipe illustrations are original drawings made for this site. Unsplash photos ({count} right now) are used under the Unsplash License and credited below. If you are a photographer and want a photo credited differently or removed, use the <a href="contact.html">contact page</a> and it will be handled promptly.</p>
       {body}
     </main>
     <footer class="site-foot wrap">
