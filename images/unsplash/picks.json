@@ -169,5 +169,50 @@
     "photographer": "Neetu Laddha",
     "photographer_page": "https://unsplash.com/@neetuladdha83",
     "alt": "brown bread with pink and green toppings"
+  },
+  "one-pan-coconut-curry-dumpling-bake": {
+    "recipe": "One-Pan Coconut Curry Dumpling Bake",
+    "id": "hlz18Ii7csU",
+    "raw": "https://images.unsplash.com/photo-1635345503639-b575157737ac?ixid=M3wxMTQ4NzQ0fDB8MXxzZWFyY2h8MXx8T25lLVBhbiUyMENvY29udXQlMjBDdXJyeSUyMER1bXBsaW5nJTIwQmFrZXxlbnwxfDB8fHwxNzk2MDE3MzE4fDA&ixlib=rb-4.1.0",
+    "page": "https://unsplash.com/photos/a-pan-filled-with-cookies-on-top-of-a-counter-hlz18Ii7csU",
+    "photographer": "Letícia Fracalossi",
+    "photographer_page": "https://unsplash.com/@leticiafracalossi",
+    "alt": "a pan filled with cookies on top of a counter"
+  },
+  "basque-burnt-cheesecake": {
+    "recipe": "Basque Burnt Cheesecake",
+    "id": "Qv86wgHErmc",
+    "raw": "https://images.unsplash.com/photo-1638519651608-412009302a02?ixid=M3wxMTQ4NzQ0fDB8MXxzZWFyY2h8Mnx8QmFzcXVlJTIwQnVybnQlMjBDaGVlc2VjYWtlfGVufDF8MHx8fDE3OTYwMTczMTl8MA&ixlib=rb-4.1.0",
+    "page": "https://unsplash.com/photos/a-cheesecake-on-a-wooden-cutting-board-with-a-knife-Qv86wgHErmc",
+    "photographer": "Luna Hu",
+    "photographer_page": "https://unsplash.com/@hyue",
+    "alt": "a cheesecake on a wooden cutting board with a knife"
+  },
+  "christmas-pavlova-wreath": {
+    "recipe": "Christmas Pavlova Wreath",
+    "id": "Pf8pXy0L1DA",
+    "raw": "https://images.unsplash.com/photo-1641848373324-bc744c442d5b?ixid=M3wxMTQ4NzQ0fDB8MXxzZWFyY2h8Mnx8Q2hyaXN0bWFzJTIwUGF2bG92YSUyMFdyZWF0aHxlbnwxfDB8fHwxNzk2MDE3MzIwfDA&ixlib=rb-4.1.0",
+    "page": "https://unsplash.com/photos/a-cake-with-white-frosting-and-strawberries-on-top-Pf8pXy0L1DA",
+    "photographer": "Léo Roza",
+    "photographer_page": "https://unsplash.com/@leoroza",
+    "alt": "a cake with white frosting and strawberries on top"
+  },
+  "stovetop-mac-cheese": {
+    "recipe": "Stovetop Mac & Cheese",
+    "id": "OYqXprumKqM",
+    "raw": "https://images.unsplash.com/photo-1708184528301-b0dad28dded5?ixid=M3wxMTQ4NzQ0fDB8MXxzZWFyY2h8M3x8U3RvdmV0b3AlMjBNYWMlMjAlMjAlMjBDaGVlc2V8ZW58MXwwfHx8MTc5NjAxNzMyMXww&ixlib=rb-4.1.0",
+    "page": "https://unsplash.com/photos/a-black-bowl-filled-with-macaroni-and-cheese-OYqXprumKqM",
+    "photographer": "Md Shohan Ridoy",
+    "photographer_page": "https://unsplash.com/@cherrylake",
+    "alt": "a black bowl filled with macaroni and cheese"
+  },
+  "lemon-ginger-chicken-soup-with-rice": {
+    "recipe": "Lemon Ginger Chicken Soup with Rice",
+    "id": "sjiX2VEVtpc",
+    "raw": "https://images.unsplash.com/photo-1584003397737-af22d880f5d8?ixid=M3wxMTQ4NzQ0fDB8MXxzZWFyY2h8NXx8TGVtb24lMjBHaW5nZXIlMjBDaGlja2VuJTIwU291cCUyMHdpdGglMjBSaWNlfGVufDF8MHx8fDE3OTYwMTczMjN8MA&ixlib=rb-4.1.0",
+    "page": "https://unsplash.com/photos/white-ceramic-bowl-with-brown-wooden-chopsticks-sjiX2VEVtpc",
+    "photographer": "Melissa Walker Horn",
+    "photographer_page": "https://unsplash.com/@sugercoatit",
+    "alt": "white ceramic bowl with brown wooden chopsticks"
   }
 }
